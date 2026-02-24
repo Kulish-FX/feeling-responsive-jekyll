@@ -1,0 +1,12 @@
+services:
+  jekyll:
+    image: jekyll/jekyll:latest
+    command: >
+      sh -c "bundle lock --add-platform aarch64-linux-gnu
+      && bundle config set --local deployment true
+      && bundle install
+      && exec jekyll serve --force_polling"
+    ports:
+      - "4000:4000"
+    volumes:
+      - .:/srv/jekyll
