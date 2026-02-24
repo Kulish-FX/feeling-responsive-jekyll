@@ -6,10 +6,7 @@ services:
     image: feeling-responsive-jekyll
     working_dir: /srv/jekyll
     command: >
-      sh -c "bundle lock --add-platform x86_64-linux --add-platform aarch64-linux
-      && bundle config set --local deployment true
-      && bundle install
-      && exec bundle exec jekyll serve --host 0.0.0.0 --force_polling"
+      sh -c "bundle lock --add-platform x86_64-linux --add-platform aarch64-linux && bundle config set --local deployment true && bundle install && exec bundle exec jekyll serve --config _config.yml,_config_dev.yml --host 0.0.0.0 --force_polling"
     ports:
       - "4000:4000"
     volumes:

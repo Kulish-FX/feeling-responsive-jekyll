@@ -11,7 +11,7 @@ WORKDIR /srv/jekyll
 
 RUN gem install bundler
 
-COPY Gemfile Gemfile.lock ./
+COPY Gemfile ./
 
 # Add glibc platform so sass-embedded gets the correct Dart Sass binary
 RUN bundle lock --add-platform x86_64-linux && \

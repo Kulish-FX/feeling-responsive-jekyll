@@ -163,7 +163,7 @@ Same as page object, plus:
 | `uri_escape` | `{{ "a b" \| uri_escape }}` | a%20b |
 | `slugify` | `{{ "Hello World" \| slugify }}` | hello-world |
 | `relative_url` | `{{ "/css/main.css" \| relative_url }}` | Relative URL |
-| `absolute_url` | `{{ "/css/main.css" \| absolute_url }}` | Full URL |
+| `absolute_url` | `{{ "/css/main.css" \ }}` | Full URL |
 
 ### Markdown & Syntax
 

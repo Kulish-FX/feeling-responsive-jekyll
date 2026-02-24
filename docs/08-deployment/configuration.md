@@ -195,7 +195,7 @@ sitemap: true
         xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for post in site.posts %}
     <url>
-      <loc>{{ post.url | absolute_url }}</loc>
+      <loc>{{ post.url  }}</loc>
       <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
@@ -204,7 +204,7 @@ sitemap: true
   {% for page in site.pages %}
     {% if page.sitemap != false %}
       <url>
-        <loc>{{ page.url | absolute_url }}</loc>
+        <loc>{{ page.url  }}</loc>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
       </url>

@@ -489,7 +489,7 @@ Posts with tag: {{ site.tags.jekyll.size }}
 ### Absolute URL
 
 ```liquid
-{{ "/css/main.css" | absolute_url }}
+{{ "/css/main.css"  }}
 <!-- https://example.com/css/main.css -->
 ```
 

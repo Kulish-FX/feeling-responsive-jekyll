@@ -401,7 +401,7 @@ url: https://example.com
 
 ```liquid
 <link rel="alternate" type="application/rss+xml" 
-      title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
+      title="{{ site.title }}" href="{{ '/feed.xml'  }}">
 ```
 
 ---
