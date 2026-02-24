@@ -1,0 +1,9 @@
+.git
+.gitignore
+_site
+.sass-cache
+.jekyll-cache
+vendor
+*.md
+.idea
+.cursor
