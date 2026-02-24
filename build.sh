@@ -1,0 +1,1 @@
+docker-compose run --rm jekyll sh -c "bundle exec jekyll build"
